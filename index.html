@@ -527,7 +527,7 @@
                 </div>
 
                 <div class="photo-frame">
-                    <img src="flores.jpg.jpeg" alt="Primeiro buquê de flores rosas" onerror="this.src='https://placehold.co/400x300/ffe4ec/c9184a?text=Foto+do+Primeiro+Buqu%C3%AA+%F0%9F%8C%B9'">
+                    <img src="foto/flores.jpg" alt="Primeiro buquê de flores rosas" onerror="this.src='https://placehold.co/400x300/ffe4ec/c9184a?text=Foto+do+Primeiro+Buqu%C3%AA+%F0%9F%8C%B9'">
                     <div class="photo-caption">Suas primeiras flores rosas 💐</div>
                 </div>
 
@@ -557,7 +557,7 @@
                 </div>
 
                 <div class="photo-frame">
-                    <img src="ursinha-mel.jpg.jpeg" alt="Ursinha Mel e presente de aniversário" onerror="this.src='https://placehold.co/400x300/dbeafe/1d4ed8?text=Foto+da+Ursinha+Mel+%F0%9F%A7%B8'">
+                    <img src="foto/ursinha-mel.jpg" alt="Ursinha Mel e presente de aniversário" onerror="this.src='https://placehold.co/400x300/dbeafe/1d4ed8?text=Foto+da+Ursinha+Mel+%F0%9F%A7%B8'">
                     <div class="photo-caption">Ursinha Mel • 01/04/2026 🎀</div>
                 </div>
 
@@ -596,7 +596,7 @@
                 <p class="page-subtitle">O motivo da minha paz todos os dias</p>
 
                 <div class="photo-frame">
-                    <img src="sorriso-dela.jpg.jpeg" alt="Sorriso lindo da Maria Eduarda" onerror="this.src='https://placehold.co/400x320/ffe4ec/c9184a?text=Foto+do+Sorriso+Dela+%E2%9C%A8'">
+                    <img src="foto/sorriso-dela.jpg" alt="Sorriso lindo da Maria Eduarda" onerror="this.src='https://placehold.co/400x320/ffe4ec/c9184a?text=Foto+do+Sorriso+Dela+%E2%9C%A8'">
                     <div class="photo-caption">O sorriso mais lindo do mundo ✨</div>
                 </div>
 
@@ -613,7 +613,7 @@
                 <p class="page-subtitle">Perfeita em cada detalhe</p>
 
                 <div class="photo-frame">
-                    <img src="ela-linda.jpg.jpeg" alt="Maria Eduarda linda" onerror="this.src='https://placehold.co/400x320/ffd1df/c9184a?text=Foto+Dela+Linda+%F0%9F%8E%80'">
+                    <img src="foto/ela-linda.jpg" alt="Maria Eduarda linda" onerror="this.src='https://placehold.co/400x320/ffd1df/c9184a?text=Foto+Dela+Linda+%F0%9F%8E%80'">
                     <div class="photo-caption">Minha princesa 👑🎀</div>
                 </div>
 
@@ -630,7 +630,7 @@
                 <p class="page-subtitle">O meu porto seguro</p>
 
                 <div class="photo-frame">
-                    <img src="nos-dois-1.jpg.jpeg" alt="Foto nossa juntos" onerror="this.src='https://placehold.co/400x320/dbeafe/1d4ed8?text=Nossa+Foto+Juntos+%F0%9F%92%99'">
+                    <img src="foto/nos-dois-1.jpg" alt="Foto nossa juntos" onerror="this.src='https://placehold.co/400x320/dbeafe/1d4ed8?text=Nossa+Foto+Juntos+%F0%9F%92%99'">
                     <div class="photo-caption">Eu & Você 💙🎀</div>
                 </div>
 
@@ -647,7 +647,7 @@
                 <p class="page-subtitle">Você curou o que havia de difícil em mim</p>
 
                 <div class="photo-frame">
-                    <img src="nos-dois-2.jpg.jpeg" alt="Foto nossa juntos sorrindo" onerror="this.src='https://placehold.co/400x320/ffe4ec/1d4ed8?text=Nossa+Foto+Juntos+%E2%9D%A4%EF%B8%8F'">
+                    <img src="foto/nos-dois-2.jpg" alt="Foto nossa juntos sorrindo" onerror="this.src='https://placehold.co/400x320/ffe4ec/1d4ed8?text=Nossa+Foto+Juntos+%E2%9D%A4%EF%B8%8F'">
                     <div class="photo-caption">Minha melhor versão é ao seu lado</div>
                 </div>
 
@@ -730,7 +730,7 @@
                 <p class="page-subtitle">Essa é apenas a primeira parte da nossa história</p>
 
                 <div class="photo-frame">
-                    <img src="favorita-casal.jpg.jpeg" alt="Nossa foto favorita" onerror="this.src='https://placehold.co/400x300/ffe4ec/c9184a?text=Nossa+Foto+Favorita+%F0%9F%92%91'">
+                    <img src="foto/favorita-casal.jpg" alt="Nossa foto favorita" onerror="this.src='https://placehold.co/400x300/ffe4ec/c9184a?text=Nossa+Foto+Favorita+%F0%9F%92%91'">
                     <div class="photo-caption">Para sempre nós dois 💍</div>
                 </div>
 
@@ -778,7 +778,6 @@
 
         // 2. Configuração dos Players do YouTube
         const players = {};
-        let ytReady = false;
         let bookOpened = false;
 
         function onYouTubeIframeAPIReady() {
@@ -802,8 +801,6 @@
                 videoId: 'kcwHq6PAYYs',
                 playerVars: { 'playsinline': 1, 'rel': 0 }
             });
-
-            ytReady = true;
         }
 
         function pauseAllPlayers() {
